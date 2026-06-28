@@ -68,3 +68,7 @@ http://localhost:8080
 - MySQL Database Design
 - Big Data Processing
 - Healthcare Domain Knowledge
+## Dataset
+100,000 synthetic records generated via generate_data.py
+Run locally: pip install faker pandas && python generate_data.py
+
