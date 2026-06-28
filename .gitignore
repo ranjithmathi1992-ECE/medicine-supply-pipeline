@@ -1,0 +1,8 @@
+*.csv
+*.json
+*.parquet
+data/
+logs/
+__pycache__/
+*.pyc
+.env
